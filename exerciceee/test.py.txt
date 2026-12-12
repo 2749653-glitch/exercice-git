@@ -1,0 +1,6 @@
+# test.py - fichier de code simple (exercice Git)
+def saluer(nom):
+    return f"Bonjour {nom}, bienvenue dans Conversaflex !"
+
+if __name__ == "__main__":
+    print(saluer("Groupe 7"))
