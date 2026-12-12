@@ -2,5 +2,10 @@
 def saluer(nom):
     return f"Bonjour {nom}, bienvenue dans Conversaflex !"
 
+def additionner(a, b):
+    """Nouvelle fonction ajoutee dans branche1"""
+    return a + b
+
 if __name__ == "__main__":
     print(saluer("Groupe 7"))
+    print("Modification faite dans branche1 : 2 + 3 =", additionner(2, 3))
